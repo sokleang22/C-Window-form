@@ -1,0 +1,17 @@
+C:\C#\Find max value app\bin\Debug\net10.0-windows\Find max value app.exe
+C:\C#\Find max value app\bin\Debug\net10.0-windows\Find max value app.deps.json
+C:\C#\Find max value app\bin\Debug\net10.0-windows\Find max value app.runtimeconfig.json
+C:\C#\Find max value app\bin\Debug\net10.0-windows\Find max value app.dll
+C:\C#\Find max value app\bin\Debug\net10.0-windows\Find max value app.pdb
+C:\C#\Find max value app\obj\Debug\net10.0-windows\Find_max_value_app.Form1.resources
+C:\C#\Find max value app\obj\Debug\net10.0-windows\Find max value app.csproj.GenerateResource.cache
+C:\C#\Find max value app\obj\Debug\net10.0-windows\Find max value app.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\Find max value app\obj\Debug\net10.0-windows\Find max value app.AssemblyInfoInputs.cache
+C:\C#\Find max value app\obj\Debug\net10.0-windows\Find max value app.AssemblyInfo.cs
+C:\C#\Find max value app\obj\Debug\net10.0-windows\Find max value app.csproj.CoreCompileInputs.cache
+C:\C#\Find max value app\obj\Debug\net10.0-windows\Find max value app.dll
+C:\C#\Find max value app\obj\Debug\net10.0-windows\refint\Find max value app.dll
+C:\C#\Find max value app\obj\Debug\net10.0-windows\Find max value app.pdb
+C:\C#\Find max value app\obj\Debug\net10.0-windows\Find max value app.genruntimeconfig.cache
+C:\C#\Find max value app\obj\Debug\net10.0-windows\ref\Find max value app.dll
+C:\C#\Find max value app\obj\Debug\net10.0-windows\Find max.FDB05484.Up2Date
